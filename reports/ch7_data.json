@@ -1,0 +1,43 @@
+{
+ "meta": {
+  "generated": "2026-12-26",
+  "chapter": "ch7",
+  "rulings": []
+ },
+ "chapter": 7,
+ "title": "Present-Value Relations",
+ "sections": [
+  {
+   "key": "pv_proxy",
+   "title": "Present-value proxy: returns on price-trend gap (tier B, no dividends)",
+   "narrative": "Campbell-Shiller needs dividends (estate panel has none; sec_fsds dividend aggregates are annual/firm-level — flagged B). Price-only version: 3y-ahead log return on HP-trend gap of log price: slope -1.11, HAC t -9.02, R² 0.137. Var(log p)/Var(trend) = 1.01 > 1 — Shiller-style excess volatility flavor: prices move more than the smoothed fundamental proxy. Sign/magnitude only; not the book's dividend-based decomposition.",
+   "table": {
+    "headers": [
+     "quantity",
+     "value"
+    ],
+    "rows": [
+     [
+      "slope (3y ret on gap)",
+      "-1.11"
+     ],
+     [
+      "HAC t",
+      "-9.02"
+     ],
+     [
+      "R²",
+      "0.137"
+     ],
+     [
+      "Var(log p)/Var(trend)",
+      "1.01"
+     ]
+    ]
+   },
+   "notes": [
+    "clm7_present_value"
+   ]
+  }
+ ]
+}

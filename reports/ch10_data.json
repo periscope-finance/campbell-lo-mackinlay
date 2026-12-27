@@ -1,0 +1,43 @@
+{
+ "meta": {
+  "generated": "2026-12-26",
+  "chapter": "ch10",
+  "rulings": []
+ },
+ "chapter": 10,
+ "title": "Fixed-Income Securities",
+ "sections": [
+  {
+   "key": "expectations_hypothesis",
+   "title": "Expectations theory: excess returns on forward-spot spread (monthly)",
+   "narrative": "Fama-Bliss style regression on FRED monthly data 2018–2026: slope -1.20 (HAC t -0.32, R² 0.001, n=108). Expectations hypothesis (pure) predicts slope 1; ours is insignificantly different from zero and far from 1 — at monthly frequency over 2018–2026 (one hiking cycle) the test has no power either way. Book's 1964–85 evidence rejects the pure form via time-varying premia; our window is too short/cyclical to replicate that rejection.",
+   "table": {
+    "headers": [
+     "quantity",
+     "value"
+    ],
+    "rows": [
+     [
+      "slope on spread",
+      "-1.20"
+     ],
+     [
+      "HAC t",
+      "-0.32"
+     ],
+     [
+      "R²",
+      "0.001"
+     ],
+     [
+      "n months",
+      "108"
+     ]
+    ]
+   },
+   "notes": [
+    "clm10_expectations"
+   ]
+  }
+ ]
+}

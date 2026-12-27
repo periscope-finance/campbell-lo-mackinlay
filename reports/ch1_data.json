@@ -1,0 +1,33 @@
+{
+ "meta": {
+  "generated": "2026-12-26",
+  "chapter": "ch1",
+  "rulings": []
+ },
+ "chapter": 1,
+ "title": "Introduction",
+ "sections": [
+  {
+   "key": "ch1_inventory",
+   "title": "Ch.1 inventory: joint-hypothesis framing",
+   "narrative": "Ch.1 frames financial econometrics as joint tests of market efficiency + equilibrium model, and maps the book's twelve chapters. No estimator or strategy is specified; testable content is in Ch.2–12 and tested there.",
+   "table": {
+    "headers": [
+     "id",
+     "item",
+     "tier"
+    ],
+    "rows": [
+     [
+      "clm1_intro",
+      "Joint-hypothesis framing",
+      "T"
+     ]
+    ]
+   },
+   "notes": [
+    "clm1_intro"
+   ]
+  }
+ ]
+}

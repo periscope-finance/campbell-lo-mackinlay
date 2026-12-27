@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "generated": "2026-12-26",
+  "chapter": "ch4",
+  "rulings": []
+ },
+ "chapter": 4,
+ "title": "Event-Study Analysis",
+ "sections": [
+  {
+   "key": "earnings_car",
+   "title": "Market-model CAR [-1,+1] around 10-Q/10-K filings",
+   "narrative": "Event study on 12569 filing-date events (sec_fsds 10-Q/10-K `filed` dates, 12 mega-caps): mean CAR +0.03%, cross-sectional t +0.60, mean standardized CAR +0.01, 50% positive. Filing date is a noisy proxy for announcement time (after-close filings, 10-Q lag), so the CAR mixes pre-announcement drift — machinery per Ch.4 (market model [-120,-11], standardized statistics), attenuated signal vs true announcement studies.",
+   "table": {
+    "headers": [
+     "quantity",
+     "value"
+    ],
+    "rows": [
+     [
+      "events",
+      "12569"
+     ],
+     [
+      "mean CAR",
+      "+0.03%"
+     ],
+     [
+      "t (cross-sectional)",
+      "+0.60"
+     ],
+     [
+      "mean standardized CAR",
+      "+0.01"
+     ],
+     [
+      "share positive",
+      "50%"
+     ]
+    ]
+   },
+   "notes": [
+    "clm4_event_study"
+   ]
+  }
+ ]
+}

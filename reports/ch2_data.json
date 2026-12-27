@@ -1,0 +1,110 @@
+{
+ "meta": {
+  "generated": "2026-12-26",
+  "chapter": "ch2",
+  "rulings": []
+ },
+ "chapter": 2,
+ "title": "The Predictability of Asset Returns",
+ "sections": [
+  {
+   "key": "variance_ratios",
+   "title": "Variance ratios of EW index log returns (2018–2026)",
+   "narrative": "Lo-MacKinlay overlapping VR(q): VR<1 at all horizons (mean reversion / nonsynchronous pricing at daily frequency); only q=2 rejects the homoskedastic random walk (z*≈−4.8) — heteroskedasticity-robust z̃ would shrink this. Book's CRSP portfolios show VR>1 at longer horizons on weekly/monthly data; daily EW 2018–2026 is a different regime (post-decimalization, ETF arbitrage).",
+   "table": {
+    "headers": [
+     "q (days)",
+     "VR(q)",
+     "z* (homosk.)"
+    ],
+    "rows": [
+     [
+      "2",
+      "0.898",
+      "-4.83"
+     ],
+     [
+      "5",
+      "0.928",
+      "-1.57"
+     ],
+     [
+      "10",
+      "0.904",
+      "-1.34"
+     ],
+     [
+      "20",
+      "0.907",
+      "-0.89"
+     ]
+    ]
+   },
+   "notes": [
+    "clm2_variance_ratio"
+   ]
+  },
+  {
+   "key": "long_horizon",
+   "title": "Long-horizon predictability regressions (Newey-West)",
+   "narrative": "252d return on term spread (10y−3m): slope -0.036, HAC t -1.55, R² 0.069. 21d return on trailing 21d return: slope -0.174, t -2.34. Overlapping observations inflate naive t-stats — HAC with horizon lags is the book's correction, applied here.",
+   "table": {
+    "headers": [
+     "regression",
+     "slope",
+     "HAC t",
+     "R²"
+    ],
+    "rows": [
+     [
+      "252d ret ~ term spread",
+      "-0.036",
+      "-1.55",
+      "0.069"
+     ],
+     [
+      "21d ret ~ trailing 21d ret",
+      "-0.174",
+      "-2.34",
+      "0.030"
+     ]
+    ]
+   },
+   "notes": [
+    "clm2_long_horizon"
+   ]
+  },
+  {
+   "key": "normality",
+   "title": "Normality diagnostics (Problem 2.5.5 style)",
+   "narrative": "Daily EW returns: skew -0.82, excess kurtosis 17.6, Jarque-Bera p≈0.0e+00, studentized range 20.0. Normality overwhelmingly rejected (fat tails) — motivating the heteroskedasticity-robust statistics used throughout the book.",
+   "table": {
+    "headers": [
+     "statistic",
+     "value"
+    ],
+    "rows": [
+     [
+      "skew",
+      "-0.82"
+     ],
+     [
+      "excess kurtosis",
+      "17.6"
+     ],
+     [
+      "Jarque-Bera p",
+      "0.0e+00"
+     ],
+     [
+      "studentized range",
+      "20.0"
+     ]
+    ]
+   },
+   "notes": [
+    "clm2_normality"
+   ]
+  }
+ ]
+}

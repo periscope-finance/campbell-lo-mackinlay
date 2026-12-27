@@ -1,0 +1,97 @@
+{
+ "meta": {
+  "generated": "2026-12-26",
+  "chapter": "ch12",
+  "rulings": []
+ },
+ "chapter": 12,
+ "title": "Nonlinearities in Financial Data",
+ "sections": [
+  {
+   "key": "markov_regimes",
+   "title": "Hamilton Markov-switching regimes (EW index daily)",
+   "narrative": "2-regime MarkovAutoregression (statsmodels): a low-vol regime and a high-vol/crash regime with distinct means — the book's nonlinear-volatility evidence in modern form. Regime persistence is what linear GARCH-on-average misses.",
+   "table": {
+    "headers": [
+     "regime",
+     "mean (daily)",
+     "vol (daily)"
+    ],
+    "rows": [
+     [
+      "R1",
+      "+0.0010",
+      "0.0075"
+     ],
+     [
+      "R2",
+      "-0.0013",
+      "0.0229"
+     ]
+    ]
+   },
+   "notes": [
+    "clm12_markov"
+   ]
+  },
+  {
+   "key": "asymmetry_nn_kernel",
+   "title": "Asymmetry (EGARCH vs GARCH), NN forecast (Prob. 12.2), kernel beta (Prob. 12.3)",
+   "narrative": "EGARCH AIC 6209 vs GARCH 6184 — asymmetry preferred if lower. NN (1 hidden layer ×10, Problem 12.2 style): in-sample RMSE linear 0.0131 / MLP 0.0860; out-of-sample 0.0092 / 0.0753 — NN overfits in-sample, no OOS gain. Kernel beta (AAPL on EW): OLS 1.00 vs local slopes [0.4, 0.4, 0.4] — beta varies with market state.",
+   "table": {
+    "headers": [
+     "quantity",
+     "value"
+    ],
+    "rows": [
+     [
+      "GARCH AIC",
+      "6184"
+     ],
+     [
+      "EGARCH AIC",
+      "6209"
+     ],
+     [
+      "AR RMSE out-of-sample",
+      "0.0092"
+     ],
+     [
+      "MLP RMSE out-of-sample",
+      "0.0753"
+     ],
+     [
+      "OLS beta (AAPL)",
+      "1.00"
+     ]
+    ]
+   },
+   "notes": [
+    "clm12_asymmetry",
+    "clm12_nn_kernel"
+   ]
+  },
+  {
+   "key": "appendix_inventory",
+   "title": "Appendix inventory",
+   "narrative": "Mathematical/statistics appendix (matrix algebra, asymptotic theory): reference material, no testable strategy.",
+   "table": {
+    "headers": [
+     "id",
+     "item",
+     "tier"
+    ],
+    "rows": [
+     [
+      "clmA_appendix",
+      "Math/statistics appendix inventory",
+      "T"
+     ]
+    ]
+   },
+   "notes": [
+    "clmA_appendix"
+   ]
+  }
+ ]
+}

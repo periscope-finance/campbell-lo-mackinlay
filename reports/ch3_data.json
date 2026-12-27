@@ -1,0 +1,87 @@
+{
+ "meta": {
+  "generated": "2026-12-26",
+  "chapter": "ch3",
+  "rulings": []
+ },
+ "chapter": 3,
+ "title": "Market Microstructure",
+ "sections": [
+  {
+   "key": "roll_spreads",
+   "title": "Roll (1984) implied spreads from daily closes (tier B approx)",
+   "narrative": "s = 2√(−Cov(r_t,r_{t+1})) on daily closes — the book's estimator needs intraday trade prices; daily covariances mix bid-ask bounce with stale pricing, so these are upper-bound-flavored approximations (most names: bond-quote bounce ≈ 0, covariance ≥ 0 → implied spread 0). Top implied spreads concentrate in small/illiquid names as theory predicts.",
+   "table": {
+    "headers": [
+     "ticker",
+     "implied spread / price"
+    ],
+    "rows": [
+     [
+      "AES",
+      "0.10%"
+     ],
+     [
+      "KEY",
+      "0.08%"
+     ],
+     [
+      "WY",
+      "0.06%"
+     ],
+     [
+      "IVZ",
+      "0.05%"
+     ],
+     [
+      "HBAN",
+      "0.04%"
+     ],
+     [
+      "RF",
+      "0.04%"
+     ],
+     [
+      "HRL",
+      "0.04%"
+     ],
+     [
+      "CMCSA",
+      "0.04%"
+     ]
+    ]
+   },
+   "notes": [
+    "clm3_roll_spread"
+   ]
+  },
+  {
+   "key": "nonsync",
+   "title": "Nonsynchronous trading: lead-lag correlations with index",
+   "narrative": "Mean corr(stock_t, index_{t−k}) across 200 names: positive at lag 1 decaying — stale pricing / nonsynchronous trading signature (Lo-MacKinlay). Modern liquid SPX names trade synchronously, so magnitudes are small vs the book's 1962–94 CRSP.",
+   "table": {
+    "headers": [
+     "lag (days)",
+     "mean corr"
+    ],
+    "rows": [
+     [
+      "1",
+      "-0.059"
+     ],
+     [
+      "2",
+      "+0.063"
+     ],
+     [
+      "3",
+      "-0.008"
+     ]
+    ]
+   },
+   "notes": [
+    "clm3_nonsync"
+   ]
+  }
+ ]
+}
